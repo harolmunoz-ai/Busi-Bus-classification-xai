@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it using the metadata in this file."
-title: "Optuna-Optimized Token-Mixing vs. Convolutional Models for Explainable Breast-Lesion Classification in Ultrasound: An Integrated-Gradients and Pointing-Game Study"
+title: "Optuna-Optimized Token-Mixing vs. Convolutional Models for Explainable Breast-Lesion Classification in Ultrasound: A Grouped Evaluation with Integrated Gradients and Pointing Game"
 authors:
   - family-names: "Sanchez"
     given-names: "Valesska"
